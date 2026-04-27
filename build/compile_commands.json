@@ -1,0 +1,32 @@
+[
+{
+  "directory": "/home/eai/demo/edgeGateway/build",
+  "command": "/usr/bin/clang++-18 -DBOOST_SYSTEM_DYN_LINK -DBOOST_SYSTEM_NO_LIB -I/home/eai/demo/edgeGateway/include -isystem /usr/include/jsoncpp -g -std=c++14 -Wall -Wextra -Wpedantic -o CMakeFiles/edge_gateway.dir/src/main.cpp.o -c /home/eai/demo/edgeGateway/src/main.cpp",
+  "file": "/home/eai/demo/edgeGateway/src/main.cpp",
+  "output": "CMakeFiles/edge_gateway.dir/src/main.cpp.o"
+},
+{
+  "directory": "/home/eai/demo/edgeGateway/build",
+  "command": "/usr/bin/clang++-18 -DBOOST_SYSTEM_DYN_LINK -DBOOST_SYSTEM_NO_LIB -I/home/eai/demo/edgeGateway/include -isystem /usr/include/jsoncpp -g -std=c++14 -Wall -Wextra -Wpedantic -o CMakeFiles/edge_gateway.dir/src/GatewayEngine.cpp.o -c /home/eai/demo/edgeGateway/src/GatewayEngine.cpp",
+  "file": "/home/eai/demo/edgeGateway/src/GatewayEngine.cpp",
+  "output": "CMakeFiles/edge_gateway.dir/src/GatewayEngine.cpp.o"
+},
+{
+  "directory": "/home/eai/demo/edgeGateway/build",
+  "command": "/usr/bin/clang++-18 -DBOOST_SYSTEM_DYN_LINK -DBOOST_SYSTEM_NO_LIB -I/home/eai/demo/edgeGateway/include -isystem /usr/include/jsoncpp -g -std=c++14 -Wall -Wextra -Wpedantic -o CMakeFiles/edge_gateway.dir/src/ModbusClient.cpp.o -c /home/eai/demo/edgeGateway/src/ModbusClient.cpp",
+  "file": "/home/eai/demo/edgeGateway/src/ModbusClient.cpp",
+  "output": "CMakeFiles/edge_gateway.dir/src/ModbusClient.cpp.o"
+},
+{
+  "directory": "/home/eai/demo/edgeGateway/build",
+  "command": "/usr/bin/clang++-18 -DBOOST_SYSTEM_DYN_LINK -DBOOST_SYSTEM_NO_LIB -I/home/eai/demo/edgeGateway/include -isystem /usr/include/jsoncpp -g -std=c++14 -Wall -Wextra -Wpedantic -o CMakeFiles/edge_gateway.dir/src/MqttPublisher.cpp.o -c /home/eai/demo/edgeGateway/src/MqttPublisher.cpp",
+  "file": "/home/eai/demo/edgeGateway/src/MqttPublisher.cpp",
+  "output": "CMakeFiles/edge_gateway.dir/src/MqttPublisher.cpp.o"
+},
+{
+  "directory": "/home/eai/demo/edgeGateway/build",
+  "command": "/usr/bin/clang++-18 -DBOOST_SYSTEM_DYN_LINK -DBOOST_SYSTEM_NO_LIB -I/home/eai/demo/edgeGateway/include -isystem /usr/include/jsoncpp -g -std=c++14 -Wall -Wextra -Wpedantic -o CMakeFiles/edge_gateway.dir/src/SqliteManager.cpp.o -c /home/eai/demo/edgeGateway/src/SqliteManager.cpp",
+  "file": "/home/eai/demo/edgeGateway/src/SqliteManager.cpp",
+  "output": "CMakeFiles/edge_gateway.dir/src/SqliteManager.cpp.o"
+}
+]
